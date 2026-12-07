@@ -1634,3 +1634,62 @@ body,
     align-self: start;
   }
 }
+
+/* Homepage Figma layout: featured study and editorial skill lists. */
+.home-projects__intro { max-width: 515px; }
+.home-projects__grid { gap: 28px 32px; }
+.home-project-card { gap: 0; padding-bottom: 0; }
+.home-project-card__details { gap: 12px; padding: 24px 32px; }
+.home-project-card__title { font-size: 20px; line-height: 28px; }
+.home-project-card__cta { position: relative; isolation: isolate; overflow: hidden; justify-content: center; flex: 0 0 40px; width: 40px; height: 40px; margin-top: 0; border-radius: 50%; background: #74672b; color: white; font-size: 19px; }
+.home-project-card__cta::before { content: ""; position: absolute; z-index: -1; inset: 0; background: #51471e; transform: scaleX(0); transform-origin: left; transition: transform .35s cubic-bezier(.25,1,.5,1); }
+.home-project-card__cta:hover::before, .home-project-card__cta:focus-visible::before, .home-project-card__cta:active::before { transform: scaleX(1); }
+.home-project-card__cta:active { transform: scale(.94); }
+.home-project-card__cta:focus-visible { outline: 3px solid #aca480; outline-offset: 3px; }
+.home-skills__groups { margin-top: 34px; }
+.home-skills__chips { display: block; max-width: 390px; font-size: 14px; line-height: 26px; }
+.home-skills__chip { display: inline; min-height: 0; border: 0; border-radius: 0; background: none; padding: 0; font-size: 14px; line-height: 26px; white-space: normal; }
+.home-skills__chip + .home-skills__chip::before { content: " · "; white-space: pre; }
+.home-footer__back-to-top { min-height: 38px; padding: 8px 20px; color: #333; font-size: 14px; line-height: 22px; }
+@media (min-width: 768px) {
+  .home-projects__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-project-card:first-child { grid-column: 1 / -1; flex-direction: row; }
+  .home-project-card:first-child .home-project-card__media { width: 48.5%; min-height: 240px; height: auto; aspect-ratio: auto; border-radius: 14px 0 0 14px; }
+  .home-project-card:first-child .home-project-card__details { justify-content: center; }
+  .home-project-card:not(:first-child) .home-project-card__media { height: 211px; aspect-ratio: auto; }
+}
+@media (max-width: 767px) {
+  .home-project-card__details { padding: 24px; }
+  .home-skills__groups { margin-top: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-project-card__cta::before { transition: none; }
+  .home-project-card__cta:active { transform: none; }
+}
+
+/* Preserve the full approved thumbnail artwork inside the Figma media frame. */
+.home-project-card__media--ai-chat { background: linear-gradient(#e0eafc, #c5d2e5); }
+.home-project-card__media--personal-loan { background: #f4dfab; }
+.home-project-card__media--rhythm { background: #e7e0d4; }
+.home-project-card__media--past-projects { background: linear-gradient(90deg, #d6e7e5, #87d1c9); }
+.home-project-card__media--ai-chat .case-study-image,
+.home-project-card__media--personal-loan .case-study-image,
+.home-project-card__media--rhythm .case-study-image,
+.home-project-card__media--past-projects .case-study-image { object-fit: contain; object-position: center top; }
+
+/* Featured study typography and arrow interaction. */
+.home-project-card:first-child .home-project-card__title { font-size: 32px; line-height: 40px; }
+.home-project-card:first-child .home-project-card__body { font-size: 18px; font-weight: 400; line-height: 26px; }
+.home-project-card__cta:hover { text-decoration: none; }
+
+/* Fill wide desktop frames while keeping the tops of the phone screens visible. */
+@media (min-width: 768px) {
+  .home-project-card__media--personal-loan .case-study-image,
+  .home-project-card__media--rhythm .case-study-image {
+    object-fit: cover;
+    object-position: center top;
+  }
+}
+
+.home-skills__chip--new-line { display: block; }
+.home-skills__chip + .home-skills__chip--new-line::before { content: none; }
