@@ -27,6 +27,11 @@
       height: auto;
     }
 
+    .cs-section-title {
+      font-size: 40px;
+      line-height: 48px;
+    }
+
     .cs-home-back-to-top-shell {
       display: flex;
       justify-content: flex-end;
@@ -61,7 +66,17 @@
       color: #5f6058;
     }
 
-    @media (max-width: 767px) {
+    @media (max-width: 767.98px) {
+      .cs-section-title {
+        font-size: 32px;
+        line-height: 40px;
+      }
+
+      .cs-outcome-heading {
+        font-size: 24px;
+        line-height: 32px;
+      }
+
       .cs-home-back-to-top-shell {
         justify-content: center;
       }
@@ -73,7 +88,7 @@
   <main id="top" class="min-h-screen bg-[#f8f8f0] text-[#333333]">
     <div class="mx-auto w-full max-w-[1280px] px-4 pb-16 md:px-8 lg:px-0">
       <section class="mx-auto mt-[60px] w-full max-w-[1216px]">
-        <div class="grid gap-8 lg:grid-cols-[795px_373px] lg:gap-12">
+        <div class="grid gap-8 lg:grid-cols-[minmax(0,795fr)_minmax(0,373fr)] lg:gap-12">
           <div class="pb-8">
             <a href="./index.html" class="cs-body-sm text-[#333333] hover:underline">← Back to Portfolio</a>
             <h1 class="cs-h1 mt-6 max-w-[612px] font-semibold text-[#2b3437]">
@@ -97,7 +112,7 @@
               <div class="h-10 w-px bg-[#abb3b7]/30"></div>
               <div class="flex min-h-10 flex-col items-start justify-start">
                 <p class="cs-h2 font-semibold text-[#74672b]">Nuxt 3</p>
-                <p class="cs-footnote mt-1 text-[#333333]">INFRASTRUCTURE MIGRATION</p>
+                <p class="cs-footnote mt-1 text-[#333333]">INFRASTRUCTURE<br />MIGRATION</p>
               </div>
             </div>
           </aside>
@@ -105,22 +120,22 @@
       </section>
 
       <section class="mx-auto mt-0 w-full max-w-[1216px] py-20">
-        <div class="grid gap-4 px-4 md:grid-cols-2 md:px-4">
-          <div class="overflow-hidden rounded-[8px] border border-[#e3e3de] bg-white">
+        <div class="mx-auto grid w-full max-w-[1182px] gap-4 md:grid-cols-[576fr_542fr] md:gap-16">
+          <div class="overflow-hidden rounded-[8px]">
             <div class="relative w-full overflow-visible md:h-[385px]">
               <img
-                src="./figma-assets/Legacy-image.png"
+                src="./figma-assets/legacy-listing.png"
                 alt="Legacy listing"
-                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full md:object-cover"
+                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full"
               />
             </div>
           </div>
-          <div class="overflow-hidden rounded-[8px] border border-[#e3e3de] bg-white">
+          <div class="overflow-hidden rounded-[8px]">
             <div class="relative w-full overflow-visible md:h-[385px]">
               <img
-                src="./figma-assets/Revamp-image.png"
+                src="./figma-assets/listing-revamp.png"
                 alt="Listing revamp"
-                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full md:object-cover"
+                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full"
               />
             </div>
           </div>
@@ -130,13 +145,13 @@
         </p>
       </section>
 
-      <section class="mx-auto w-full max-w-[1216px] rounded-[26px] bg-[#e3e1d5] px-8 py-[100px]">
-        <div class="grid gap-10 lg:grid-cols-[341px_747px] lg:gap-16">
-          <h2 class="cs-h1 font-semibold text-[#2b3437]">
+      <section class="mx-auto w-full max-w-[1216px] rounded-[26px] bg-[#e3e1d5] px-8 py-20">
+        <div class="grid gap-10 lg:grid-cols-[minmax(0,341fr)_minmax(0,747fr)] lg:gap-16">
+          <h2 class="cs-h2 cs-section-title font-semibold text-[#2b3437]">
             Context &amp; Strategic Shift
           </h2>
           <div>
-            <p class="cs-h4 font-semibold text-[#586064]">
+            <p class="cs-h5 font-semibold text-[#586064]">
               The objective wasn&apos;t merely a facelift. We faced a critical technical pivot-migrating the product
               from a legacy system to a new Nuxt 3 micro-frontend setup. Simultaneously, the business demanded a shift
               toward a user focused &amp; AI-assisted discovery to combat rising customer acquisition costs.
@@ -177,20 +192,20 @@
       </section>
 
       <section class="mx-auto w-full max-w-[1216px] py-[100px]">
-        <div class="grid gap-10 lg:grid-cols-[576px_476px] lg:justify-between">
+        <div class="grid gap-10 lg:grid-cols-[minmax(0,576fr)_minmax(0,476fr)] xl:grid-cols-[576px_476px] xl:justify-between">
           <div>
             <p class="cs-body-sm text-[#333333]">PROBLEM FRAMING</p>
-            <h2 class="cs-h1 mt-4 font-semibold text-[#2b3437]">
+            <h2 class="cs-h2 cs-section-title mt-4 font-semibold text-[#2b3437]">
               Identifying the leak in the conversion funnel
             </h2>
             <article class="mt-8">
               <p class="cs-h2 font-semibold text-[#74672b]">01</p>
               <h3 class="cs-h4 font-semibold text-[#2b3437]">What was breaking</h3>
-              <p class="cs-body-sm mt-3 whitespace-pre-line text-[#586064]">
-Low repeat engagement and retention after the initial card application
-Limited ability to identify and reconnect with customers across journeys
-Inconsistent experiences across markets due to lack of standardized playbooks
-AI capabilities was not meaningfully integrated into user decision flows for a more personalised experience
+              <p class="cs-body-sm mt-3 whitespace-normal text-[#586064] md:whitespace-pre-line">
+Low repeat engagement and retention after the initial card application.
+Limited ability to identify and reconnect with customers across journeys.
+Inconsistent experiences across markets due to lack of standardized playbooks.
+AI capabilities was not meaningfully integrated into user decision flows for a more personalised experience.
               </p>
             </article>
             <article class="mt-8">
@@ -228,22 +243,22 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
         </div>
       </section>
 
-      <section class="mx-auto w-full max-w-[1216px] rounded-[26px] bg-[#e3e1d5] px-8 py-[100px]">
-        <div class="grid gap-10 lg:grid-cols-[576px_384px] lg:justify-between">
-          <h2 class="cs-h1 font-semibold text-[#333333]">
+      <section class="mx-auto w-full max-w-[1216px] rounded-[18px] bg-[#e3e1d5] px-8 py-20">
+        <div class="grid gap-10 lg:grid-cols-[minmax(0,576fr)_minmax(0,384fr)] xl:grid-cols-[576px_384px] xl:justify-between">
+          <h2 class="cs-h2 cs-section-title font-semibold text-[#333333]">
             The Launch-and-Learn Model
           </h2>
           <p class="cs-h4 pt-2 font-semibold text-[#74672b]">
             Continuous A/B testing allowed us to validate high-risk features before global rollout.
           </p>
         </div>
-        <div class="mt-12 grid gap-0 rounded-[12px] border border-white/10 md:grid-cols-3">
-          <article class="rounded-t-[12px] bg-[#74672b] p-[40px] text-[#f8f8f0] md:rounded-b-none md:rounded-l-[12px] md:rounded-tr-none">
-            <div class="flex h-10 w-10 items-center justify-center">
+        <div class="mt-12 grid gap-0 rounded-[18px] border border-white/10 md:grid-cols-3">
+          <article class="rounded-t-[18px] bg-[#74672b] p-[40px] text-[#f8f8f0] md:rounded-b-none md:rounded-l-[18px] md:rounded-tr-none">
+            <div class="flex h-6 w-6 items-center justify-center">
               <img
-                src="./figma-assets/AI-review-icon.png"
+                src="./figma-assets/launch-ai-review.svg"
                 alt="AI Curated Review icon"
-                class="h-[44px] w-[44px] object-contain"
+                class="h-6 w-6 object-contain"
               />
             </div>
             <h3 class="cs-h4 mt-3 font-semibold">AI Curated Review</h3>
@@ -252,11 +267,11 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
             </p>
           </article>
           <article class="bg-[#74672b] p-[40px] text-[#f8f8f0]">
-            <div class="flex h-10 w-10 items-center justify-center">
+            <div class="flex h-6 w-6 items-center justify-center">
               <img
-                src="./figma-assets/Comparison-icon.png"
+                src="./figma-assets/launch-comparison.svg"
                 alt="Side-by-side Comparison icon"
-                class="h-[44px] w-[44px] object-contain"
+                class="h-6 w-6 object-contain"
               />
             </div>
             <h3 class="cs-h4 mt-3 font-semibold">Side-by-side Comparison</h3>
@@ -265,12 +280,12 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
               decide more easily.
             </p>
           </article>
-          <article class="rounded-b-[12px] bg-[#74672b] p-[40px] text-[#f8f8f0] md:rounded-b-none md:rounded-r-[12px] md:rounded-bl-none">
-            <div class="flex h-10 w-10 items-center justify-center">
+          <article class="rounded-b-[18px] bg-[#74672b] p-[40px] text-[#f8f8f0] md:rounded-b-none md:rounded-r-[18px] md:rounded-bl-none">
+            <div class="flex h-6 w-6 items-center justify-center">
               <img
-                src="./figma-assets/Removal-icon.png"
+                src="./figma-assets/launch-removal.svg"
                 alt="The 'Removal' Test icon"
-                class="h-[44px] w-[44px] object-contain"
+                class="h-6 w-6 object-contain"
               />
             </div>
             <h3 class="cs-h4 mt-3 font-semibold">The &apos;Removal&apos; Test</h3>
@@ -282,7 +297,7 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
       </section>
 
       <section class="mx-auto w-full max-w-[1216px] px-8 pb-0 pt-[100px]">
-        <h2 class="cs-h1 text-center font-semibold text-[#2b3437]">
+        <h2 class="cs-h2 cs-section-title text-center font-semibold text-[#2b3437]">
           Outcome and Learnings
         </h2>
         <div class="mt-12 border-y border-[#74672b]">
@@ -296,7 +311,7 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
               <div class="divide-y divide-[#74672b]/15">
                 <div class="grid grid-cols-[260px_360px_300px] gap-6 px-4 py-8 md:grid-cols-3 md:gap-[118px]">
                   <article>
-                    <h3 class="cs-h3 font-semibold text-[#2b3437]">Choice Paralysis</h3>
+                    <h3 class="cs-h3 cs-outcome-heading font-semibold text-[#2b3437]">Choice Paralysis</h3>
                   </article>
                   <article>
                     <span class="cs-footnote inline-block rounded bg-[#e3e3de] px-3 py-1 font-semibold text-[#333333]">
@@ -321,7 +336,7 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
                 </div>
                 <div class="grid grid-cols-[260px_360px_300px] gap-6 px-4 py-8 md:grid-cols-3 md:gap-[118px]">
                   <article>
-                    <h3 class="cs-h3 font-semibold text-[#2b3437]">Distrust of &apos;Promoted&apos; Content</h3>
+                    <h3 class="cs-h3 cs-outcome-heading font-semibold text-[#2b3437]">Distrust of &apos;Promoted&apos; Content</h3>
                   </article>
                   <article>
                     <span class="cs-footnote inline-block rounded bg-[#e3e3de] px-3 py-1 font-semibold text-[#333333]">
@@ -346,7 +361,7 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
                 </div>
                 <div class="grid grid-cols-[260px_360px_300px] gap-6 px-4 py-8 md:grid-cols-3 md:gap-[118px]">
                   <article>
-                    <h3 class="cs-h3 font-semibold text-[#2b3437]">Feature Overload</h3>
+                    <h3 class="cs-h3 cs-outcome-heading font-semibold text-[#2b3437]">Feature Overload</h3>
                   </article>
                   <article>
                     <span class="cs-footnote inline-block rounded bg-[#e3e3de] px-3 py-1 font-semibold text-[#333333]">
@@ -388,8 +403,8 @@ AI capabilities was not meaningfully integrated into user decision flows for a m
           />
         </div>
 
-        <div class="mt-8 rounded-[26px] bg-[#333333] px-6 py-8 md:px-12 md:py-12">
-          <p class="cs-h4 max-w-[1054px] font-semibold text-[#e1c78f]">
+        <div class="mt-8 rounded-[12px] bg-[#333333] px-6 py-6 md:px-12">
+          <p class="cs-h5 max-w-[1054px] font-semibold text-[#e1c78f]">
             &quot;The architecture of a choice is as important as the choice itself. By reducing noise, we empowered users to find value faster.&quot;
           </p>
         </div>
