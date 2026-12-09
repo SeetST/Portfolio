@@ -329,6 +329,8 @@
 @media (max-width: 767px) {
   .hero-layout {
     gap: 20px;
+    padding-top: 32px;
+    padding-bottom: 32px;
   }
 
   .hero-layout__content {
@@ -344,15 +346,16 @@
   }
 
   .hero-decision-system {
-    width: min(100%, 317px);
+    width: 100%;
     height: 296px;
     margin-inline: auto;
+    container-type: inline-size;
   }
 
   .hero-decision-system__sources {
     grid-template-rows: repeat(5, 40px);
     gap: 24px;
-    width: 95px;
+    width: 118px;
   }
 
   .hero-decision-system__source {
@@ -371,28 +374,43 @@
   }
 
   .hero-decision-system__connectors {
-    left: 95px;
+    left: 118px;
     top: 8px;
-    width: 129px;
+    width: calc(100% - 211px);
     height: 281px;
   }
 
   .hero-decision-system__feeders {
-    width: 126px;
+    width: calc(100% - 3px);
     height: 281px;
   }
 
-  .hero-decision-system__signal {
+  .hero-decision-system__connectors::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
     left: -4px;
+    right: 20px;
+    top: 138.5px;
+    height: 3px;
+    background: #74672b;
+  }
+
+  .hero-decision-system__signal {
+    z-index: 2;
+    left: auto;
+    right: 0;
     top: 133px;
-    width: 133px;
+    width: 124px;
+    max-width: none;
     height: 14px;
   }
 
   .hero-decision-system__beam {
+    z-index: 3;
     --hero-beam-start: 0;
-    --hero-beam-travel-end: 99px;
-    --hero-beam-end: 133px;
+    --hero-beam-travel-end: calc(100cqw - 241px);
+    --hero-beam-end: calc(100cqw - 207px);
     top: 138px;
     left: -4px;
     width: 34px;
@@ -400,8 +418,9 @@
   }
 
   .hero-decision-system__outcome {
-    left: 224px;
-    top: 94px;
+    left: auto;
+    right: 0;
+    top: 101.5px;
     width: 93px;
   }
 
@@ -431,7 +450,6 @@
     line-height: 14px;
   }
 }
-
 
 body,
 .type-family-sans {
@@ -1502,6 +1520,12 @@ body,
 }
 
 @media (max-width: 767px) {
+  .home-projects-section,
+  .career-section {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
   .home-projects-layout {
     gap: 24px;
   }
@@ -1659,6 +1683,7 @@ body,
   .home-project-card:not(:first-child) .home-project-card__media { height: 211px; aspect-ratio: auto; }
 }
 @media (max-width: 767px) {
+  .home-page .section-shell { padding-left: 16px; padding-right: 16px; }
   .home-project-card__details { padding: 24px; }
   .home-skills__groups { margin-top: 24px; }
 }
