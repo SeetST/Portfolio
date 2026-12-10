@@ -1628,8 +1628,8 @@ body,
   }
 
   .hero-title {
-    font-size: var(--hero-title-size-mobile);
-    line-height: var(--hero-title-line-mobile);
+    font-size: 32px;
+    line-height: 40px;
   }
 
   .hero-body {
@@ -1641,6 +1641,21 @@ body,
   .hero-cta {
     font-size: var(--hero-cta-size-mobile);
     line-height: var(--hero-cta-line-mobile);
+  }
+
+  .career-timeline .timeline-line {
+    top: 13px;
+    bottom: 8px;
+    height: auto;
+  }
+
+  .career-timeline > ol > li > span,
+  .career-timeline .timeline-extra__item > span {
+    top: 8px;
+  }
+
+  .career-item__body {
+    font-size: 14px;
   }
 
   .career-item__header {
