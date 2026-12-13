@@ -1702,6 +1702,22 @@ body,
   .home-project-card__details { padding: 24px; }
   .home-skills__groups { margin-top: 24px; }
 }
+/* Let each mobile study remain in view as the next one scrolls over it. */
+@media (max-width: 767px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .home-projects-layout { opacity: 1; transform: none; }
+  .home-projects__grid { display: flex; flex-direction: column; gap: 25vh; }
+  .home-projects__grid::after { content: ""; flex: none; height: 25vh; }
+  .home-project-card { position: sticky; top: 80px; flex: none; opacity: 1; transform: none; }
+  .home-project-card:nth-child(2),
+  .home-project-card:nth-child(4) { min-height: var(--featured-card-height, 0px); }
+  .home-project-card:nth-child(2) .home-project-card__cta,
+  .home-project-card:nth-child(4) .home-project-card__cta { margin-top: auto; }
+  .home-project-card:focus-within { z-index: 1; }
+}
+@media (max-width: 400px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .home-project-card:nth-child(2) .home-project-card__details { padding-top: 8px; padding-bottom: 8px; }
+  .home-project-card:nth-child(2) .home-project-card__text-group { gap: 5px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .home-project-card__cta::before { transition: none; }
   .home-project-card__cta:active { transform: none; }

@@ -554,6 +554,20 @@ Singapore Grand Prix</p>
   }
 
   ready(function(){
+    var projectGrid = document.querySelector('.home-projects__grid');
+    var featuredCard = projectGrid && projectGrid.querySelector('.home-project-card');
+    if(featuredCard){
+      var syncFeaturedCardHeight = function(){
+        projectGrid.style.setProperty('--featured-card-height', featuredCard.offsetHeight + 'px');
+      };
+      if('ResizeObserver' in window){
+        new ResizeObserver(syncFeaturedCardHeight).observe(featuredCard);
+      } else {
+        window.addEventListener('resize', syncFeaturedCardHeight);
+      }
+      syncFeaturedCardHeight();
+    }
+
     // Subtle per-section scroll transition (parallax/reveal style)
     var sections = Array.prototype.slice.call(document.querySelectorAll('[data-parallax="true"]'));
     function applySectionState(el, visible, ratio){
