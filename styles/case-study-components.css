@@ -395,8 +395,6 @@ html {
 
 .cs-pattern-card__quote {
   width: 100%;
-  padding-left: 18px;
-  border-left: 2px solid var(--cs-color-primary);
 }
 
 .cs-pattern-card__quote-text {
@@ -412,7 +410,7 @@ html {
   margin: 0;
   border-radius: var(--cs-radius-pill);
   background: var(--cs-color-border);
-  padding: 4px 12px;
+  padding: 8px 16px;
   color: var(--cs-color-text);
 }
 
@@ -818,10 +816,6 @@ html {
 
   .cs-pattern-card__header {
     gap: 12px;
-  }
-
-  .cs-pattern-card__quote {
-    padding-left: 16px;
   }
 
   .cs-pattern-grid {
