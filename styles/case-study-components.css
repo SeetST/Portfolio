@@ -1006,7 +1006,7 @@ html {
 
   .cs-phone-carousel__viewport {
     overflow: visible;
-    width: auto;
+    width: 100%;
   }
 
   .cs-phone-carousel__track {
@@ -1014,6 +1014,12 @@ html {
     overflow: visible;
     padding-right: 0;
     scroll-snap-type: none;
+  }
+
+  .cs-phone-carousel__item {
+    flex: 0 1 var(--cs-phone-width);
+    min-width: 0;
+    margin-inline: 0;
   }
 
   .cs-phone-carousel__dots {
@@ -1029,6 +1035,7 @@ html {
   }
 
   .cs-phone-carousel {
+    grid-template-columns: minmax(0, 1fr);
     justify-items: start;
   }
 
@@ -1039,7 +1046,8 @@ html {
   }
 
   .cs-phone-figure {
-    width: 495px;
+    width: 100%;
+    margin: 0;
     justify-items: center;
   }
 
