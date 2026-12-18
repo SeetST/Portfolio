@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-responsive-qa",
+  "private": true,
+  "scripts": {
+    "test:research-responsive": "node --test tests/research-responsive.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
