@@ -66,7 +66,18 @@
       color: #5f6058;
     }
 
+    @media (min-width: 1024px) and (max-width: 1279.98px) {
+      section.cs-tablet-section-inset {
+        width: calc(100% - 64px);
+      }
+    }
+
     @media (max-width: 767.98px) {
+      .cs-credit-header-title {
+        font-size: var(--cs-type-h1-size);
+        line-height: var(--cs-type-h1-line);
+      }
+
       .cs-section-title {
         font-size: 32px;
         line-height: 40px;
@@ -87,55 +98,55 @@
 <body>
   <main id="top" class="min-h-screen bg-[#f8f8f0] text-[#333333]">
     <div class="mx-auto w-full max-w-[1280px] px-4 pb-16 md:px-8 lg:px-0">
-      <section class="mx-auto mt-[60px] w-full max-w-[1216px]">
-        <div class="grid gap-8 lg:grid-cols-[minmax(0,795fr)_minmax(0,373fr)] lg:gap-12">
-          <div class="pb-8">
+      <section class="cs-tablet-section-inset mx-auto mt-[60px] w-full max-w-[1216px]">
+        <div class="flex flex-col gap-12">
+          <div>
             <a href="./index.html" class="cs-body-sm text-[#333333] hover:underline">← Back to Portfolio</a>
-            <h1 class="cs-h1 mt-6 max-w-[612px] font-semibold text-[#2b3437]">
-              <span class="text-[rgb(116_103_43_/_var(--tw-text-opacity,_1))]">Designing for Decision:</span>
+            <h1 class="cs-h1 cs-credit-header-title mt-4 max-w-[795px] font-semibold text-[#2b3437]">
+              <span class="block text-[rgb(116_103_43_/_var(--tw-text-opacity,_1))]">Designing for Decision:</span>
               The Credit Card Listing Revamp
             </h1>
-            <p class="cs-body-sm mt-6 text-[#333333]">CASE STUDY: PERSONAL FINANCE</p>
+            <p class="cs-caption mt-4 text-[#333333]">CASE STUDY: PERSONAL FINANCE</p>
           </div>
-          <aside class="pb-4">
+          <aside class="grid gap-8 lg:grid-cols-[minmax(0,593fr)_minmax(0,556fr)] lg:items-center lg:gap-16">
             <div class="border-l border-[#aca480] pl-6">
-              <p class="cs-body font-semibold text-[#333333]">
-                Led the redesign of the credit card listing experience to support platform migration and improve
-                cross-channel UX, and delivered the side-by-side comparison feature from concept to launch.
+              <p class="cs-body text-[#333333]">
+                I led the redesign of MoneySmart’s credit card listing experience during a platform migration,
+                with the goal of making card comparison clearer, more trustworthy, and more useful for high-intent users.
               </p>
             </div>
-            <div class="mt-8 grid grid-cols-[minmax(0,150px)_1px_minmax(0,1fr)] items-start gap-4">
-              <div class="flex min-h-10 flex-col items-start justify-start">
+            <div class="grid grid-cols-[max-content_1px_minmax(0,1fr)] items-stretch gap-4 sm:gap-6">
+              <div>
                 <p class="cs-h2 font-semibold text-[#74672b]">12%</p>
-                <p class="cs-footnote mt-1 max-w-[122px] text-[#333333]">UPLIFT IN CREDIT CARD CVR</p>
+                <p class="cs-caption text-[#333333]">UPLIFT IN CONVERSION</p>
               </div>
-              <div class="h-10 w-px bg-[#abb3b7]/30"></div>
-              <div class="flex min-h-10 flex-col items-start justify-start">
+              <div class="w-px bg-[#abb3b7]/30"></div>
+              <div>
                 <p class="cs-h2 font-semibold text-[#74672b]">Nuxt 3</p>
-                <p class="cs-footnote mt-1 text-[#333333]">INFRASTRUCTURE<br />MIGRATION</p>
+                <p class="cs-caption text-[#333333]">INFRASTRUCTURE MIGRATION</p>
               </div>
             </div>
           </aside>
         </div>
       </section>
 
-      <section class="mx-auto mt-0 w-full max-w-[1216px] py-20">
+      <section class="cs-tablet-section-inset mx-auto mt-0 w-full max-w-[1216px] py-20">
         <div class="mx-auto grid w-full max-w-[1182px] gap-4 md:grid-cols-[576fr_542fr] md:gap-16">
           <div class="overflow-hidden rounded-[8px]">
-            <div class="relative w-full overflow-visible md:h-[385px]">
+            <div class="relative w-full overflow-visible lg:h-[385px]">
               <img
                 src="./figma-assets/legacy-listing.png"
                 alt="Legacy listing"
-                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full"
+                class="mx-auto block h-auto max-h-none w-full object-contain lg:h-full"
               />
             </div>
           </div>
           <div class="overflow-hidden rounded-[8px]">
-            <div class="relative w-full overflow-visible md:h-[385px]">
+            <div class="relative w-full overflow-visible lg:h-[385px]">
               <img
                 src="./figma-assets/listing-revamp.png"
                 alt="Listing revamp"
-                class="mx-auto block h-auto max-h-none w-full object-contain md:h-full"
+                class="mx-auto block h-auto max-h-none w-full object-contain lg:h-full"
               />
             </div>
           </div>
@@ -145,7 +156,7 @@
         </p>
       </section>
 
-      <section class="mx-auto w-full max-w-[1216px] rounded-[26px] bg-[#e3e1d5] px-8 py-20">
+      <section class="cs-tablet-section-inset mx-auto w-full max-w-[1216px] rounded-[26px] bg-[#e3e1d5] px-8 py-20">
         <div class="grid gap-10 lg:grid-cols-[minmax(0,341fr)_minmax(0,747fr)] lg:gap-16">
           <h2 class="cs-h2 cs-section-title font-semibold text-[#2b3437]">
             Context &amp; Strategic Shift
@@ -191,7 +202,7 @@
         </div>
       </section>
 
-      <section class="mx-auto w-full max-w-[1216px] py-[100px]">
+      <section class="cs-tablet-section-inset mx-auto w-full max-w-[1216px] py-[100px]">
         <div class="grid gap-10 lg:grid-cols-[minmax(0,576fr)_minmax(0,476fr)] xl:grid-cols-[576px_476px] xl:justify-between">
           <div>
             <p class="cs-body-sm text-[#333333]">PROBLEM FRAMING</p>
@@ -238,7 +249,7 @@ The existing page presented a lot of information, but it didn’t always help us
         </div>
       </section>
 
-      <section class="mx-auto w-full max-w-[1216px] rounded-[18px] bg-[#e3e1d5] px-8 py-20">
+      <section class="cs-tablet-section-inset mx-auto w-full max-w-[1216px] rounded-[18px] bg-[#e3e1d5] px-8 py-20">
         <div class="grid gap-10 lg:grid-cols-[minmax(0,576fr)_minmax(0,384fr)] xl:grid-cols-[576px_384px] xl:justify-between">
           <h2 class="cs-h2 cs-section-title font-semibold text-[#333333]">
             The Launch-and-Learn Model
